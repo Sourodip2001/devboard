@@ -21,7 +21,7 @@ jobs:
     uses: ./.github/workflows/code-test.yml 
   push:
    uses: ./.github/workflows/ci.yml
-   needs: [code-quality,secret-scanning,dependecy-check,docker-checks,SonarQube,code-tests]
+   needs: [code-quality,secret-scanning,dependecy-check,docker-checks,SonarQube,code-test]
    secrets: inherit
 
   
